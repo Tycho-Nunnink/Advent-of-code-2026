@@ -14,12 +14,12 @@ nextItter (i, s) = (i + 1, s ++ reverse (take i (drop (i - 1) s)))
 
 main1 :: IO ()
 main1 = putStrLn
-     . take len
-     . drop (start - 1)
-     . snd
-     . head
-     . dropWhile ((< start + len - 1) . length . snd)
-     $ iterate nextItter (1, seed)
+      . take len
+      . drop (start - 1)
+      . snd
+      . head
+      . dropWhile ((< start + len - 1) . length . snd)
+      $ iterate nextItter (1, seed)
 
 -- 2e graads vergelijking oplossen
 whatItter :: Int -> Int
